@@ -114,7 +114,7 @@ namespace ef_3
         public DbSet<Stud_Course> Stud_Courses { get; set; }
         public DbSet<Course_Inst> Course_Insts { get; set; }
 
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder) 
         {
             optionsBuilder.UseSqlServer("Server=.;Database=ITIDb;Trusted_Connection=True;TrustServerCertificate=True");
         }
